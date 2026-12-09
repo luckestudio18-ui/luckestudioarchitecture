@@ -58,47 +58,47 @@
 
   const projects = {
     villa: {
-      kicker: '01 / VIVIENDA', title: 'Villa In\u00e9s', location: 'La Mesa, Cundinamarca', image: 'assets/img/villa-ines.webp',
+      kicker: '01 / VIVIENDA', title: 'Villa In\u00e9s', location: 'La Mesa, Cundinamarca', image: './villa-ines.webp',
       description: 'Remodelaci\u00f3n de una vivienda campestre en la vereda Zapata, La Mesa. La intervenci\u00f3n actualiz\u00f3 cocina, \u00e1reas comunes y dormitorios; incorpor\u00f3 una piscina rodeada de piedra natural, vegetaci\u00f3n aut\u00f3ctona y zonas de descanso, favoreciendo la iluminaci\u00f3n natural, la ventilaci\u00f3n cruzada y la conexi\u00f3n con el paisaje.',
       facts: ['Vivienda', 'Remodelaci\u00f3n', 'La Mesa']
     },
     minimarket: {
-      kicker: '02 / COMERCIAL', title: 'Minimarket', location: 'San Juan de La Vega, Cundinamarca', image: 'assets/img/minimarket.webp',
+      kicker: '02 / COMERCIAL', title: 'Minimarket', location: 'San Juan de La Vega, Cundinamarca', image: './minimarket.webp',
       description: 'Dise\u00f1o de un minimarket concebido como un espacio funci\u00f3nal y acogedor para su contexto rural. La propuesta optimiza la circulaci\u00f3n y la exhibici\u00f3n de productos mediante materiales c\u00e1lidos, iluminaci\u00f3n y vegetaci\u00f3n. La est\u00e9tica campestre se mantiene en di\u00e1logo con el entorno y la vida comunitaria.',
       facts: ['Dise\u00f1o comercial', 'Remodelaci\u00f3n', 'La Vega']
     },
     biodiversidad: {
-      kicker: '03 / M\u00c9RITO Y RECONOCIMIENTO', title: 'Recipientes de Biodiversidad', location: 'Ciudad Montes, Puente Aranda, Bogot\u00e1 D.C.', image: 'assets/img/biodiversidad.webp',
+      kicker: '03 / M\u00c9RITO Y RECONOCIMIENTO', title: 'Recipientes de Biodiversidad', location: 'Ciudad Montes, Puente Aranda, Bogot\u00e1 D.C.', image: './biodiversidad.webp',
       description: 'Iniciativa de dise\u00f1o urbano-ecol\u00f3gico y participativo organizada por las universidades de Los Andes, Javeriana y La Salle. La propuesta busca promover biodiversidad y fortalecer el v\u00ednculo entre las personas y su entorno natural mediante intervenciones colaborativas en el espacio p\u00fablico.',
       facts: ['Ganador Community Challenge', '2024', 'Coautor: Luis Fernando Cantor']
     },
     tejer: {
-      kicker: '04 / INVESTIGACI\u00d3N', title: 'Tejer para Regenerar', location: 'Parque Nacional Natural Chingaza, La Calera', image: 'assets/img/tejer-regenerar.webp',
+      kicker: '04 / INVESTIGACI\u00d3N', title: 'Tejer para Regenerar', location: 'Parque Nacional Natural Chingaza, La Calera', image: './tejer-regenerar.webp',
       description: 'Proyecto de investigaci\u00f3n en arquitectura regenerativa que explora la relaci\u00f3n entre arquitectura, paisaje y permanencia en un ecosistema de p\u00e1ramo. La propuesta trabaja con ligereza, modularidad y reversibilidad mediante un sistema constructivo en acero adaptable y desmontable, pensado para reducir el impacto y permitir el retiro de la infraestructura.',
       facts: ['Arquitectura regenerativa', 'Chingaza', 'Coautores: Luis Fernando Cantor y Nicol\u00e1s Luengas Franz']
     },
     ninos: {
-      kicker: '05 / EQUIPAMIENTO LOCAL', title: 'Jard\u00edn Infantil Ni\u00f1os de Papel', location: 'Barrio Bel\u00e9n, Bogot\u00e1 D.C.', image: 'assets/img/ninos-de-papel.webp',
+      kicker: '05 / EQUIPAMIENTO LOCAL', title: 'Jard\u00edn Infantil Ni\u00f1os de Papel', location: 'Barrio Bel\u00e9n, Bogot\u00e1 D.C.', image: './ninos-de-papel.webp',
       description: 'Proyecto de equipamiento educativo que integra accesibilidad, sostenibilidad y bienestar comunitario. Su dise\u00f1o considera la morfolog\u00eda y las alturas del entorno, y propone un ambiente seguro e inclusivo para el aprendizaje y el desarrollo de los ni\u00f1os.',
       facts: ['Equipamiento educativo', 'Belén', 'Coautor: Camilo Almonacid']
     },
     serendipia: {
-      kicker: '06 / PATRIMONIO CULTURAL', title: 'Serendipia Faenza', location: 'Las Nieves, Santa Fe, Bogot\u00e1 D.C.', image: 'assets/img/serendipia-faenza.webp',
+      kicker: '06 / PATRIMONIO CULTURAL', title: 'Serendipia Faenza', location: 'Las Nieves, Santa Fe, Bogot\u00e1 D.C.', image: './serendipia-faenza.webp',
       description: 'Propuesta de vivienda universitaria junto al Teatro Faenza. El proyecto busca conectar el legado hist\u00f3rico del sector con nuevas oportunidades de aprendizaje y encuentro, incorporando apartamentos, \u00e1reas de estudio, espacios sociales, jardines, terrazas, coworking y zonas comerciales.',
       facts: ['Vivienda universitaria', 'Integracion patrimonial', 'Taller de patrimonio cultural']
     },
     lienzo: {
-      kicker: '07 / DISE\u00d1O URBANO', title: 'Parque El Lienzo de Agua', location: 'Charal\u00e1, Santander', image: 'assets/img/parque-lienzo-agua.webp',
+      kicker: '07 / DISE\u00d1O URBANO', title: 'Parque El Lienzo de Agua', location: 'Charal\u00e1, Santander', image: './parque-lienzo-agua.webp',
       description: 'Proyecto que hace parte del masterplan Tejiendo Charal\u00e1 y propone integrar espacios verdes y sostenibles en el \u00e1rea urbana. El parque articula naturaleza, agua, recorridos ecol\u00f3gicos y zonas de descanso para promover el encuentro, la recreaci\u00f3n y la conexi\u00f3n de la comunidad con su entorno.',
       facts: ['Masterplan Tejiendo Charal\u00e1', 'Espacio p\u00fablico', 'Coautor: Luis Fernando Cantor']
     },
     eron: {
-      kicker: '08 / INFRAESTRUCTURA', title: 'C\u00e1rcel Eron Riohacha', location: 'Riohacha, La Guajira', image: 'assets/img/placeholder-eron.svg',
+      kicker: '08 / INFRAESTRUCTURA', title: 'C\u00e1rcel Eron Riohacha', location: 'Riohacha, La Guajira', image: './placeholder-eron.svg',
       description: 'Participaci\u00f3n en el dise\u00f1o del urbanismo y los caminaderos del complejo, desarrollo y ejecuci\u00f3n de soluciones en estructura met\u00e1lica, y coordinaci\u00f3n de estructura y carpinter\u00eda met\u00e1lica en obra. El proyecto tiene un \u00e1rea aproximada de 36.000 m2.',
       facts: ['Urbanismo', 'Estructura met\u00e1lica', 'Aprox. 36.000 m\u00b2']
     },
     campin: {
-      kicker: '09 / ESTRUCTURAS', title: 'M\u00f3dulos Multifunci\u00f3nales', location: 'Estadio Nemesio Camacho El Camp\u00edn, Bogot\u00e1 D.C.', image: 'assets/img/placeholder-campin.svg',
+      kicker: '09 / ESTRUCTURAS', title: 'M\u00f3dulos Multifunci\u00f3nales', location: 'Estadio Nemesio Camacho El Camp\u00edn, Bogot\u00e1 D.C.', image: './placeholder-campin.svg',
       description: 'Desarrollo integral del proyecto desde el dise\u00f1o y la programaci\u00f3n hasta la gesti\u00f3n y ejecuci\u00f3n. Incluye coordinaci\u00f3n de compras, contratistas, proveedores, personal, materiales y actividades de obra, con seguimiento directo de la ejecuci\u00f3n y entrega.',
       facts: ['Dise\u00f1o y ejecuci\u00f3n', 'Coordinaci\u00f3n de obra', 'El Camp\u00edn']
     }
