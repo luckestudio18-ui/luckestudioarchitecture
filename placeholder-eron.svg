@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1000">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#303330"/><stop offset="1" stop-color="#77786f"/></linearGradient><pattern id="p" width="42" height="42" patternUnits="userSpaceOnUse"><path d="M0 42V0H42" fill="none" stroke="#ffffff" stroke-opacity=".13" stroke-width="1"/></pattern></defs>
+<rect width="1400" height="1000" fill="url(#g)"/><rect width="1400" height="1000" fill="url(#p)"/>
+<g fill="none" stroke="#e9e6dc" stroke-width="5" opacity=".78"><path d="M170 760V320h1060v440M260 760V410h880v350M360 760V500h680v260M170 320l530-170 530 170M170 760h1060M260 410h880M360 500h680"/><path d="M700 150v610M170 320h1060" stroke-width="2"/></g>
+<g fill="#f4f0e7" font-family="Arial,sans-serif"><text x="92" y="112" font-size="28" letter-spacing="8">LUCKE STUDIO</text><text x="92" y="870" font-size="24" letter-spacing="5">INFRAESTRUCTURA INSTITUCIONAL</text><text x="92" y="925" font-size="18" letter-spacing="3" opacity=".7">RIOHACHA · LA GUAJIRA</text></g>
+</svg>

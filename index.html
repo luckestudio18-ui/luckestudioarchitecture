@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#20211f">
+  <meta name="description" content="Lucke Studio | Arquitectura. Portafolio de Santiago C&aacute;rdenas Luque: arquitectura, dise&ntilde;o, urbanismo y desarrollo de soluciones constructivas.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Lucke Studio | Arquitectura">
+  <meta property="og:description" content="Arquitectura, dise&ntilde;o y desarrollo de soluciones constructivas.">
+  <meta property="og:image" content="assets/img/hero-01.webp">
+  <title>Lucke Studio | Arquitectura</title>
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Lucke Studio, inicio">
+        <img src="assets/img/lucke-logo-dark.png" alt="Lucke" class="brand-logo">
+        <span class="brand-caption">STUDIO <i>|</i> ARQUITECTURA</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="main-nav">
+        <span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Navegacion principal">
+        <a href="#inicio" class="nav-link active">Inicio</a>
+        <a href="#proyectos" class="nav-link">Proyectos</a>
+        <a href="#estudio" class="nav-link">Lucke Studio</a>
+        <a href="#formacion" class="nav-link">Formaci&oacute;n Acad&eacute;mica</a>
+        <a href="#contacto" class="nav-link nav-contact">Hablemos <span aria-hidden="true">&nearr;</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-label="Portada">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide is-active" style="background-image:url('assets/img/hero-01.webp')"></div>
+        <div class="hero-slide" style="background-image:url('assets/img/hero-02.webp')"></div>
+        <div class="hero-slide" style="background-image:url('assets/img/hero-03.webp')"></div>
+      </div>
+      <div class="hero-shade"></div>
+      <div class="hero-content wrap">
+        <p class="eyebrow light">LUCKE STUDIO <span></span> ARQUITECTURA &amp; DISENO</p>
+        <p class="hero-overline" id="hero-overline">PROYECTO DE INVESTIGACION &middot; CHINGAZA</p>
+        <h1 id="hero-title">Arquitectura que dialoga con su entorno.</h1>
+        <p class="hero-copy" id="hero-copy">Espacios pensados desde el lugar, la materia y las formas de habitar.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#proyectos">Explorar proyectos <span aria-hidden="true">&rarr;</span></a>
+          <a class="button button-ghost" href="#contacto">Hablemos de tu proyecto</a>
+        </div>
+      </div>
+      <div class="hero-bottom wrap">
+        <div class="hero-counter"><strong id="hero-current">01</strong><span></span><small>03</small></div>
+        <div class="hero-dots" role="group" aria-label="Cambiar imagen de portada">
+          <button class="hero-dot is-active" type="button" aria-label="Mostrar proyecto 1" data-slide="0"></button>
+          <button class="hero-dot" type="button" aria-label="Mostrar proyecto 2" data-slide="1"></button>
+          <button class="hero-dot" type="button" aria-label="Mostrar proyecto 3" data-slide="2"></button>
+        </div>
+        <a class="scroll-cue" href="#proyectos">DESLICE PARA EXPLORAR <span aria-hidden="true">&darr;</span></a>
+      </div>
+    </section>
+
+    <section class="intro section-pad">
+      <div class="wrap intro-grid">
+        <p class="eyebrow">01 / MIRADA</p>
+        <div>
+          <h2>Dise&ntilde;ar es comprender el lugar <em>antes de intervenirlo.</em></h2>
+          <p class="intro-text">Lucke Studio explora la arquitectura desde la relaci&oacute;n entre las personas, el territorio y la materialidad. Cada proyecto es una oportunidad para construir espacios funcionales, sensibles y coherentes con su contexto.</p>
+        </div>
+        <div class="intro-mark" aria-hidden="true">L<span>.</span></div>
+      </div>
+    </section>
+
+    <section class="projects-section section-pad" id="proyectos">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">02 / PORTAFOLIO</p>
+            <h2>Proyectos <em>seleccionados.</em></h2>
+          </div>
+          <p class="section-note">Una mirada a proyectos de arquitectura, espacio publico, dise&ntilde;o y ejecuci&oacute;n.</p>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filtrar proyectos">
+          <button class="filter-button is-active" type="button" data-filter="all">Todos <span>09</span></button>
+          <button class="filter-button" type="button" data-filter="arquitectura">Arquitectura</button>
+          <button class="filter-button" type="button" data-filter="urbano">Urbanismo</button>
+          <button class="filter-button" type="button" data-filter="comercial">Comercial</button>
+          <button class="filter-button" type="button" data-filter="estructuras">Estructuras</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card project-card-large" data-category="arquitectura" data-project="villa">
+            <button class="project-open" type="button" aria-label="Ver proyecto Villa In&eacute;s">
+              <span class="project-image"><img src="assets/img/villa-ines.webp" alt="Piscina y vegetaci&oacute;n de una vivienda campestre remodelada" loading="lazy"></span>
+              <span class="project-meta"><span>01 / VIVIENDA</span><span>LA MESA, CUNDINAMARCA</span></span>
+              <span class="project-title-row"><strong>Villa In&eacute;s</strong><span class="round-arrow">&nearr;</span></span>
+              <span class="project-subtitle">Casa campestre &middot; Remodelacion de vivienda</span>
+            </button>
+          </article>
+
+          <article class="project-card" data-category="comercial" data-project="minimarket">
+            <button class="project-open" type="button" aria-label="Ver proyecto Minimarket">
+              <span class="project-image"><img src="assets/img/minimarket.webp" alt="Interior de minimarket con madera, vegetaci&oacute;n y mobiliario comercial" loading="lazy"></span>
+              <span class="project-meta"><span>02 / COMERCIAL</span><span>LA VEGA, CUNDINAMARCA</span></span>
+              <span class="project-title-row"><strong>Minimarket</strong><span class="round-arrow">&nearr;</span></span>
+              <span class="project-subtitle">Remodelacion de local comercial</span>
+            </button>
+          </article>
+
+          <article class="project-card" data-category="urbano" data-project="biodiversidad">
+            <button class="project-open" type="button" aria-label="Ver proyecto Recipientes de Biodiversidad">
+              <span class="project-image"><img src="assets/img/biodiversidad.webp" alt="Intervencion urbana y ecologica para recipientes de biodiversidad" loading="lazy"></span>
+              <span class="project-meta"><span>03 / RECONOCIMIENTO</span><span>BOGOTA D.C.</span></span>
+              <span class="project-title-row"><strong>Recipientes de Biodiversidad</strong><span class="round-arrow">&nearr;</span></span>
+              <span class="project-subtitle">Ganador Community Challenge 2024</span>
+            </button>
+          </article>
+
+          <article class="project-card project-card-large" data-category="arquitectura" data-project="tejer">
+            <button class="project-open" type="button" aria-label="Ver proyecto Tejer para Regenerar">
+              <span class="project-image"><img src="assets/img/tejer-regenerar.webp" alt="Visualizacion arquitect&oacute;nica del proyecto Tejer para Regenerar en Chingaza" loading="lazy"></span>
+              <span class="project-meta"><span>04 / INVESTIGACION</span><span>LA CALERA, CUNDINAMARCA</span></span>
+              <span class="project-title-row"><strong>Tejer para Regenerar</strong><span class="round-arrow">&nearr;</span></span>
+              <span class="project-subtitle">Arquitectura regenerativa &middot; Ecosistema de p&aacute;ramo</span>
+            </button>
+          </article>
+
+          <article class="project-card" data-category="arquitectura" data-project="ni&ntilde;os">
+            <button class="project-open" type="button" aria-label="Ver proyecto Ni&ntilde;os de Papel">
+              <span class="project-image"><img src="assets/img/ninos-de-papel.webp" alt="Render arquitect&oacute;nico del jard&iacute;n infantil Ni&ntilde;os de Papel" loading="lazy"></span>
+              <span class="project-meta"><span>05 / EQUIPAMIENTO</span><span>BELEN, BOGOTA D.C.</span></span>
+              <span class="project-title-row"><strong>Ni&ntilde;os de Papel</strong><span class="round-arrow">&nearr;</span></span>
+              <span class="project-subtitle">Jardin infantil &middot; Equipamiento local</span>
+            </button>
+          </article>
+
+          <article class="project-card" data-category="arquitectura" data-project="serendipia">
+            <button class="project-open" type="button" aria-label="Ver proyecto Serendipia Faenza">
+              <span class="project-image"><img src="assets/img/serendipia-faenza.webp" alt="Modelo urbano del proyecto de vivienda universitaria Serendipia Faenza" loading="lazy"></span>
+              <span class="project-meta"><span>06 / PATRIMONIO</span><span>LAS NIEVES, BOGOTA D.C.</span></span>
+              <span class="project-title-row"><strong>Serendipia Faenza</strong><span class="round-arrow">&nearr;</span></span>
+              <span class="project-subtitle">Vivienda universitaria</span>
+            </button>
+          </article>
+
+          <article class="project-card" data-category="urbano" data-project="lienzo">
+            <button class="project-open" type="button" aria-label="Ver proyecto Parque El Lienzo de Agua">
+              <span class="project-image"><img src="assets/img/parque-lienzo-agua.webp" alt="Paisaje urbano de Charal&aacute; con arquitectura tradicional y vegetaci&oacute;n" loading="lazy"></span>
+              <span class="project-meta"><span>07 / DISENO URBANO</span><span>CHARALA, SANTANDER</span></span>
+              <span class="project-title-row"><strong>Parque El Lienzo de Agua</strong><span class="round-arrow">&nearr;</span></span>
+              <span class="project-subtitle">Masterplan Tejiendo Charal&aacute;</span>
+            </button>
+          </article>
+
+          <article class="project-card" data-category="estructuras" data-project="eron">
+            <button class="project-open" type="button" aria-label="Ver proyecto C&aacute;rcel Eron Riohacha">
+              <span class="project-image"><img src="assets/img/placeholder-eron.svg" alt="Ilustracion arquitect&oacute;nica de infraestructura institucional" loading="lazy"></span>
+              <span class="project-meta"><span>08 / INFRAESTRUCTURA</span><span>RIOHACHA, LA GUAJIRA</span></span>
+              <span class="project-title-row"><strong>C&aacute;rcel Eron Riohacha</strong><span class="round-arrow">&nearr;</span></span>
+              <span class="project-subtitle">Urbanismo y soluciones en estructura metalica</span>
+            </button>
+          </article>
+
+          <article class="project-card" data-category="estructuras" data-project="campin">
+            <button class="project-open" type="button" aria-label="Ver proyecto M&oacute;dulos Multifuncionales El Camp&iacute;n">
+              <span class="project-image"><img src="assets/img/placeholder-campin.svg" alt="Ilustracion arquitect&oacute;nica de m&oacute;dulos multifuncionales" loading="lazy"></span>
+              <span class="project-meta"><span>09 / ESTRUCTURAS</span><span>BOGOTA D.C.</span></span>
+              <span class="project-title-row"><strong>M&oacute;dulos Multifuncionales</strong><span class="round-arrow">&nearr;</span></span>
+              <span class="project-subtitle">Estadio Nemesio Camacho El Camp&iacute;n</span>
+            </button>
+          </article>
+        </div>
+        <p class="portfolio-footnote">Las imagenes de los proyectos acad&eacute;micos provienen del portafolio suministrado. Las tarjetas de Eron y El Camp&iacute;n incluyen ilustraciones provisionales para sustituir por fotografias o renders del proyecto.</p>
+      </div>
+    </section>
+
+    <section class="studio-section section-pad" id="estudio">
+      <div class="wrap studio-grid">
+        <div class="studio-photo-wrap">
+          <img class="studio-photo" src="assets/img/santiago-profile.webp" alt="Retrato de Santiago C&aacute;rdenas Luque" loading="lazy">
+          <span class="photo-caption">SANTIAGO C&Aacute;RDENAS LUQUE <i>ARQUITECTO</i></span>
+        </div>
+        <div class="studio-copy">
+          <p class="eyebrow">03 / EL ESTUDIO</p>
+          <h2>LUCKE <em>STUDIO.</em></h2>
+          <p class="studio-lead">Santiago C&aacute;rdenas Luque</p>
+          <p>Arquitecto egresado de la Facultad de Arquitectura, Dise&ntilde;o y Urbanismo de la Universidad de La Salle, interesado en el dise&ntilde;o arquitect&oacute;nico y el desarrollo de soluciones constructivas.</p>
+          <p>Su trabajo integra funcionalidad, calidad espacial y una exploracion constante de materiales y tecnicas constructivas, especialmente en estructuras met&aacute;licas y madera. Cada proyecto busca responder a las necesidades de sus usuarios y a las condiciones de su entorno.</p>
+          <div class="studio-values">
+            <div><strong>01</strong><span>Dise&ntilde;o arquitect&oacute;nico</span></div>
+            <div><strong>02</strong><span>Coordinaci&oacute;n y obra</span></div>
+            <div><strong>03</strong><span>Materialidad y detalle</span></div>
+          </div>
+          <a class="text-link" href="#contacto">Conversemos sobre su proyecto <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="experience-section section-pad" id="formacion">
+      <div class="wrap">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">04 / TRAYECTORIA</p>
+            <h2>Formaci&oacute;n <em>Acad&eacute;mica.</em></h2>
+          </div>
+          <p class="section-note">Conocimiento tecnico y experiencia aplicada en el desarrollo y ejecuci&oacute;n de proyectos.</p>
+        </div>
+        <div class="timeline-grid">
+          <div class="timeline-column">
+            <h3>Formaci&oacute;n</h3>
+            <article class="timeline-item">
+              <span class="timeline-date">2020 &mdash; 2026</span>
+              <div><h4>Pregrado en Arquitectura</h4><p>Universidad de La Salle &middot; Bogot&aacute; D.C.</p></div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-date">2021</span>
+              <div><h4>Diplomado en Dise&ntilde;o Arquitect&oacute;nico (AutoCAD)</h4><p>Polit&eacute;cnico de Colombia</p></div>
+            </article>
+            <h3 class="subheading">Herramientas</h3>
+            <div class="skill-list"><span>AutoCAD</span><span>Revit</span><span>SketchUp</span><span>Illustrator</span><span>Photoshop</span><span>Twinmotion</span><span>Enscape</span></div>
+          </div>
+          <div class="timeline-column">
+            <h3>Experiencia profesional</h3>
+            <article class="timeline-item">
+              <span class="timeline-date">2026</span>
+              <div><h4>Arquitecto</h4><p>Industrias Metalumin S.A.S. &middot; Bogot&aacute; D.C.</p><small>Desarrollo y coordinaci&oacute;n de proyectos arquitect&oacute;nicos y de estructuras met&aacute;licas, desde el dise&ntilde;o hasta su ejecuci&oacute;n.</small></div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-date">2024 &mdash; 2025</span>
+              <div><h4>Dise&ntilde;ador arquitect&oacute;nico y supervisor de obra</h4><p>Euritmia Arquitectura y Dise&ntilde;o S.A.S.</p><small>Dise&ntilde;o arquitect&oacute;nico e interior, planimetr&iacute;a, presupuestos, cantidades y seguimiento de obra.</small></div>
+            </article>
+            <article class="timeline-item">
+              <span class="timeline-date">2022 &mdash; 2023</span>
+              <div><h4>Asesor de dise&ntilde;o y dimensionado</h4><p>Homecenter (Sodimac Colombia)</p><small>Asesor&iacute;a en maderas, tableros melam&iacute;nicos, carpinter&iacute;a y optimizaci&oacute;n de materiales.</small></div>
+            </article>
+          </div>
+        </div>
+        <div class="skills-footer">
+          <div><span class="eyebrow">COMPETENCIAS</span><p>Dise&ntilde;o arquitect&oacute;nico &middot; Dise&ntilde;o interior &middot; Modelado BIM &middot; Planimetr&iacute;a &middot; Detalles constructivos &middot; Presupuestos &middot; APU &middot; Programaci&oacute;n de obra &middot; Coordinaci&oacute;n de contratistas y proveedores &middot; Estructuras met&aacute;licas.</p></div>
+          <div><span class="eyebrow">IDIOMAS</span><p>Espa&ntilde;ol nativo <i>/</i> Ingl&eacute;s B1</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="map-section section-pad" id="territorio">
+      <div class="wrap">
+        <div class="section-heading map-heading">
+          <div><p class="eyebrow">05 / TERRITORIO</p><h2>Arquitectura <em>en contexto.</em></h2></div>
+          <p class="section-note">Ubicaciones de proyectos con coordenadas registradas en el portafolio.</p>
+        </div>
+        <div class="map-frame"><div id="project-map" role="region" aria-label="Mapa de ubicaciones de proyectos de Lucke Studio"></div></div>
+        <p class="map-caption"><span class="map-dot"></span> Siete ubicaciones georreferenciadas en Cundinamarca, Bogot&aacute; D.C. y Santander.</p>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <div class="wrap quote-inner">
+        <p class="eyebrow light">UNA IDEA PARA HABITAR</p>
+        <blockquote>“La buena arquitectura deberia acoger al hombre, dejarle que viva y habite alli, y no abrumarle con su charla.”</blockquote>
+        <p class="quote-author">PETER ZUMTHOR</p>
+      </div>
+    </section>
+
+    <section class="contact-section section-pad" id="contacto">
+      <div class="wrap contact-grid">
+        <div>
+          <p class="eyebrow">06 / CONTACTO</p>
+          <h2>Hablemos de<br><em>su proyecto.</em></h2>
+          <p class="contact-copy">Cada idea merece una conversacion. Cuente que necesita y exploremos juntos la mejor manera de llevarla a cabo.</p>
+        </div>
+        <div class="contact-links">
+          <a class="contact-link" href="https://wa.me/573213591531" target="_blank" rel="noopener"><span>WHATSAPP</span><strong>+57 321 359 1531</strong><i aria-hidden="true">&nearr;</i></a>
+          <a class="contact-link" href="mailto:luckestudio18@gmail.com"><span>CORREO</span><strong>luckestudio18@gmail.com</strong><i aria-hidden="true">&nearr;</i></a>
+          <a class="contact-link" href="https://www.instagram.com/luckestudio/" target="_blank" rel="noopener"><span>INSTAGRAM</span><strong>@luckestudio</strong><i aria-hidden="true">&nearr;</i></a>
+          <a class="contact-link" href="https://www.tiktok.com/@luckestudio" target="_blank" rel="noopener"><span>TIKTOK</span><strong>@luckestudio</strong><i aria-hidden="true">&nearr;</i></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-top">
+      <a class="footer-brand" href="#inicio"><img src="assets/img/lucke-logo-white.png" alt="Lucke Studio"><span>ARQUITECTURA</span></a>
+      <p>SANTIAGO C&Aacute;RDENAS LUQUE</p>
+      <a class="back-top" href="#top">VOLVER ARRIBA <span aria-hidden="true">&uarr;</span></a>
+    </div>
+    <div class="wrap footer-bottom"><span>&copy; <span id="year">2026</span> Lucke Studio. Todos los derechos reservados.</span><span>BOGOTA D.C. &middot; COLOMBIA</span></div>
+  </footer>
+
+  <div class="project-modal" id="project-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" type="button" aria-label="Cerrar proyecto" data-close-modal>&times;</button>
+      <div class="modal-image-wrap"><img id="modal-image" src="" alt=""></div>
+      <div class="modal-content">
+        <p class="eyebrow" id="modal-kicker"></p>
+        <h2 id="modal-title"></h2>
+        <p class="modal-location" id="modal-location"></p>
+        <p class="modal-description" id="modal-description"></p>
+        <div class="modal-facts" id="modal-facts"></div>
+        <a class="text-link" href="#contacto" data-close-modal>Hablemos de un proyecto similar <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
